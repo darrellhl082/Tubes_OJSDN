@@ -1,0 +1,17 @@
+{
+  "burst_levels": [
+    "random_stress"
+  ],
+  "duration_s": 600,
+  "invalid_retries": 1,
+  "max_runtime_s": 19800,
+  "modes": [
+    "always_on",
+    "central_greedy",
+    "micro_agent"
+  ],
+  "repetitions": 10,
+  "schedule_seed": 990043,
+  "seed_base": 9900,
+  "warmup_s": 60
+}

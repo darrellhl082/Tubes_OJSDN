@@ -1,0 +1,18 @@
+{
+  "alpha": 0.1,
+  "gamma": 0.9,
+  "epsilon_start": 1.0,
+  "epsilon_min": 0.05,
+  "epsilon_decay": 0.995,
+  "episodes": 300,
+  "steps_per_episode": 120,
+  "queue_capacity_packets": 100,
+  "guardrail_queue_fraction": 0.7,
+  "hold_down_seconds": 30,
+  "reward_weights": {
+    "energy": 1.0,
+    "drop": 10.0,
+    "delay": 3.0,
+    "toggle": 0.5
+  }
+}

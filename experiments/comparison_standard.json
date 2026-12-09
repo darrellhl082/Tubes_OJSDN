@@ -1,0 +1,11 @@
+{
+  "modes": ["always_on", "central_greedy", "micro_agent"],
+  "burst_levels": ["low", "medium", "high"],
+  "repetitions": 10,
+  "seed_base": 9700,
+  "schedule_seed": 970043,
+  "duration_s": 600,
+  "warmup_s": 60,
+  "invalid_retries": 1,
+  "max_runtime_s": 63000
+}

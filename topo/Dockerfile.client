@@ -1,0 +1,15 @@
+FROM ubuntu:20.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+        ca-certificates \
+        iproute2 \
+        iputils-ping \
+        iperf3 \
+        net-tools \
+    && test "$(iperf3 --version | head -n 1 | cut -d ' ' -f 2)" = "3.7" \
+    && rm -rf /var/lib/apt/lists/*
+
+CMD ["bash"]

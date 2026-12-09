@@ -1,0 +1,5 @@
+{
+  "active_power_w": 10.0,
+  "sleep_power_w": 0.5,
+  "wake_power_w": 10.0
+}

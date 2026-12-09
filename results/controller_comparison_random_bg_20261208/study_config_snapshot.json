@@ -1,0 +1,52 @@
+{
+  "burst_levels": [
+    "random_stress"
+  ],
+  "campaign_max_runtime_s": 23400,
+  "duration_s": 600,
+  "main": {
+    "invalid_retries": 1,
+    "max_runtime_s": 19800,
+    "repetitions": 10,
+    "schedule_seed": 990043,
+    "seed_base": 9900
+  },
+  "modes": [
+    "always_on",
+    "central_greedy",
+    "micro_agent"
+  ],
+  "pilot": {
+    "invalid_retries": 0,
+    "max_runtime_s": 3600,
+    "repetitions": 1,
+    "schedule_seed": 980043,
+    "seed_base": 9800
+  },
+  "qos_acceptance": {
+    "drop_ratio_absolute_margin": 0.001,
+    "energy_saving_ci95_lower_must_exceed": 0.0,
+    "p99_is_informational": true,
+    "p99_latency_relative_margin": 0.1,
+    "reference_mode": "always_on"
+  },
+  "replayer": {
+    "udp_setup_retries": 1,
+    "udp_setup_retry_backoff_ms": 50
+  },
+  "schema_version": 1,
+  "selected_stage": "main",
+  "trace": {
+    "load_bands_mbps_per_edge": {
+      "high": 9.0,
+      "low": 5.0,
+      "medium": 7.0
+    },
+    "max_edge_mbps": 10.5,
+    "max_od_mbps": 5.0,
+    "spike_multiplier_max": 1.2,
+    "spike_multiplier_min": 1.1,
+    "spike_probability": 0.008
+  },
+  "warmup_s": 60
+}

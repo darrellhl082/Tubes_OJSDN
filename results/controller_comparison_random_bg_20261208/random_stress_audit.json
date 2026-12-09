@@ -1,0 +1,61 @@
+{
+  "complete_design": true,
+  "energy_by_mode": {
+    "always_on": {
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "mean": 0.0,
+      "n": 10,
+      "positive_saving_supported": false
+    },
+    "central_greedy": {
+      "ci95_high": 0.17746555634107908,
+      "ci95_low": 0.1545106834018436,
+      "mean": 0.16598811987146134,
+      "n": 10,
+      "positive_saving_supported": true
+    },
+    "micro_agent": {
+      "ci95_high": 0.45657781993248364,
+      "ci95_low": 0.4304044083716185,
+      "mean": 0.44349111415205106,
+      "n": 10,
+      "positive_saving_supported": true
+    }
+  },
+  "invalid_runs": 16,
+  "metrics_rows": 46,
+  "per_band_csv": "random_stress_per_band.csv",
+  "per_link_csv": "random_stress_per_link.csv",
+  "per_link_telemetry_coverage_pass": true,
+  "per_link_telemetry_runs_checked": 30,
+  "qos": {
+    "central_greedy": {
+      "drop_allowed_delta": 0.001,
+      "drop_delta_ci95_high": 1.7558116838288045e-05,
+      "drop_delta_mean": 5.6406183119886135e-06,
+      "p99_allowed_delta_ms": 0.24712,
+      "p99_delta_ci95_high_ms": 13.331516349862687,
+      "p99_delta_mean_ms": 7.0099,
+      "paired_n": 10,
+      "pass": false
+    },
+    "micro_agent": {
+      "drop_allowed_delta": 0.001,
+      "drop_delta_ci95_high": 0.0001381326276407037,
+      "drop_delta_mean": 7.705545547378988e-05,
+      "p99_allowed_delta_ms": 0.24712,
+      "p99_delta_ci95_high_ms": 46.98433368061673,
+      "p99_delta_mean_ms": 27.826800000000002,
+      "paired_n": 10,
+      "pass": false
+    }
+  },
+  "recorded_valid_runs": 30,
+  "run_audit_csv": "random_stress_run_audit.csv",
+  "stage": "main",
+  "udp_client_attempt_rows": 331220,
+  "udp_setup_recovered_attempts": 20,
+  "udp_setup_retry_attempts": 20,
+  "valid_runs": 30
+}
